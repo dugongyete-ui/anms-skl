@@ -1,0 +1,499 @@
+[
+ {
+  "id": "S",
+  "from": "ricks-clips-studio/SKILL.md",
+  "to": "KIT-SKILL.md",
+  "lines": 31,
+  "markers_replaced": 17
+ },
+ {
+  "id": "F01",
+  "from": "ricks-clips-studio/references/01_WORKFLOW.md",
+  "to": "references/01_WORKFLOW.md",
+  "lines": 27,
+  "markers_replaced": 2
+ },
+ {
+  "id": "F02",
+  "from": "ricks-clips-studio/references/02_STORY_FORMULA.md",
+  "to": "references/02_STORY_FORMULA.md",
+  "lines": 41,
+  "markers_replaced": 0
+ },
+ {
+  "id": "F03",
+  "from": "ricks-clips-studio/references/03_CAMERA_GRAMMAR.md",
+  "to": "references/03_CAMERA_GRAMMAR.md",
+  "lines": 133,
+  "markers_replaced": 1
+ },
+ {
+  "id": "F04",
+  "from": "ricks-clips-studio/references/04_SHAPE_GUIDE.md",
+  "to": "references/04_SHAPE_GUIDE.md",
+  "lines": 81,
+  "markers_replaced": 7
+ },
+ {
+  "id": "F05",
+  "from": "ricks-clips-studio/references/05_AGENT_TEAM.md",
+  "to": "references/05_AGENT_TEAM.md",
+  "lines": 19,
+  "markers_replaced": 7
+ },
+ {
+  "id": "F06",
+  "from": "ricks-clips-studio/references/06_CHECKS.md",
+  "to": "references/06_CHECKS.md",
+  "lines": 19,
+  "markers_replaced": 3
+ },
+ {
+  "id": "F07",
+  "from": "ricks-clips-studio/references/07_BASIC_LIGHT.md",
+  "to": "references/07_BASIC_LIGHT.md",
+  "lines": 8,
+  "markers_replaced": 2
+ },
+ {
+  "id": "F08",
+  "from": "ricks-clips-studio/references/08_PREMIUM_LIGHT.md",
+  "to": "references/08_PREMIUM_LIGHT.md",
+  "lines": 52,
+  "markers_replaced": 5
+ },
+ {
+  "id": "L01",
+  "from": "ricks-clips-studio/library/characters/CHARACTERS.md",
+  "to": "library/characters/CHARACTERS.md",
+  "lines": 31,
+  "markers_replaced": 3
+ },
+ {
+  "id": "L02",
+  "from": "ricks-clips-studio/library/characters/characters.json",
+  "to": "library/characters/characters.json",
+  "lines": 162,
+  "markers_replaced": 20
+ },
+ {
+  "id": "L03",
+  "from": "ricks-clips-studio/library/environments/ENVIRONMENTS.md",
+  "to": "library/environments/ENVIRONMENTS.md",
+  "lines": 27,
+  "markers_replaced": 5
+ },
+ {
+  "id": "C",
+  "from": "ricks-clips-studio/code/CODE_README.md",
+  "to": "CODE_README.md",
+  "lines": 33,
+  "markers_replaced": 21
+ },
+ {
+  "id": "K01",
+  "from": "ricks-clips-studio/code/package-lock.json",
+  "to": "package-lock.json",
+  "lines": 4680,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K02",
+  "from": "ricks-clips-studio/code/package.json",
+  "to": "package.json",
+  "lines": 31,
+  "markers_replaced": 7
+ },
+ {
+  "id": "K03",
+  "from": "ricks-clips-studio/code/remotion.config.ts",
+  "to": "remotion.config.ts",
+  "lines": 17,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K04",
+  "from": "ricks-clips-studio/code/render.bat",
+  "to": "render.bat",
+  "lines": 45,
+  "markers_replaced": 4
+ },
+ {
+  "id": "K05",
+  "from": "ricks-clips-studio/code/render.command",
+  "to": "render.command",
+  "lines": 26,
+  "markers_replaced": 4
+ },
+ {
+  "id": "K06",
+  "from": "ricks-clips-studio/code/src/Root.tsx",
+  "to": "src/Root.tsx",
+  "lines": 7,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K07",
+  "from": "ricks-clips-studio/code/src/engine/VERSION",
+  "to": "src/engine/VERSION",
+  "lines": 1,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K08",
+  "from": "ricks-clips-studio/code/src/engine/camera/camera.ts",
+  "to": "src/engine/camera/camera.ts",
+  "lines": 299,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K09",
+  "from": "ricks-clips-studio/code/src/engine/camera/takes_api.ts",
+  "to": "src/engine/camera/takes_api.ts",
+  "lines": 33,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K10",
+  "from": "ricks-clips-studio/code/src/engine/chars/charparts.ts",
+  "to": "src/engine/chars/charparts.ts",
+  "lines": 757,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K11",
+  "from": "ricks-clips-studio/code/src/engine/chars/faceLight.ts",
+  "to": "src/engine/chars/faceLight.ts",
+  "lines": 7,
+  "markers_replaced": 3
+ },
+ {
+  "id": "K12",
+  "from": "ricks-clips-studio/code/src/engine/chars/rig.tsx",
+  "to": "src/engine/chars/rig.tsx",
+  "lines": 435,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K13",
+  "from": "ricks-clips-studio/code/src/engine/chars_full/charparts.ts",
+  "to": "src/engine/chars_full/charparts.ts",
+  "lines": 805,
+  "markers_replaced": 3
+ },
+ {
+  "id": "K14",
+  "from": "ricks-clips-studio/code/src/engine/chars_full/faceLight.ts",
+  "to": "src/engine/chars_full/faceLight.ts",
+  "lines": 164,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K15",
+  "from": "ricks-clips-studio/code/src/engine/chars_full/rig.tsx",
+  "to": "src/engine/chars_full/rig.tsx",
+  "lines": 452,
+  "markers_replaced": 3
+ },
+ {
+  "id": "K16",
+  "from": "ricks-clips-studio/code/src/engine/check/check_framing.ts",
+  "to": "src/engine/check/check_framing.ts",
+  "lines": 190,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K17",
+  "from": "ricks-clips-studio/code/src/engine/check/check_logic.ts",
+  "to": "src/engine/check/check_logic.ts",
+  "lines": 45,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K18",
+  "from": "ricks-clips-studio/code/src/engine/check/gates.ts",
+  "to": "src/engine/check/gates.ts",
+  "lines": 60,
+  "markers_replaced": 4
+ },
+ {
+  "id": "K19",
+  "from": "ricks-clips-studio/code/src/engine/core/clock.ts",
+  "to": "src/engine/core/clock.ts",
+  "lines": 44,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K20",
+  "from": "ricks-clips-studio/code/src/engine/core/staging.ts",
+  "to": "src/engine/core/staging.ts",
+  "lines": 48,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K21",
+  "from": "ricks-clips-studio/code/src/engine/kits/downtown/street.tsx",
+  "to": "src/engine/kits/downtown/street.tsx",
+  "lines": 179,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K22",
+  "from": "ricks-clips-studio/code/src/engine/kits/downtown/town.tsx",
+  "to": "src/engine/kits/downtown/town.tsx",
+  "lines": 235,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K23",
+  "from": "ricks-clips-studio/code/src/engine/kits/downtown/townData.ts",
+  "to": "src/engine/kits/downtown/townData.ts",
+  "lines": 84,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K24",
+  "from": "ricks-clips-studio/code/src/engine/kits/grocery/store.tsx",
+  "to": "src/engine/kits/grocery/store.tsx",
+  "lines": 431,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K25",
+  "from": "ricks-clips-studio/code/src/engine/kits/streetcar/streetcar.tsx",
+  "to": "src/engine/kits/streetcar/streetcar.tsx",
+  "lines": 254,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K26",
+  "from": "ricks-clips-studio/code/src/engine/look/draw.ts",
+  "to": "src/engine/look/draw.ts",
+  "lines": 331,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K27",
+  "from": "ricks-clips-studio/code/src/engine/look/ink.ts",
+  "to": "src/engine/look/ink.ts",
+  "lines": 617,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K28",
+  "from": "ricks-clips-studio/code/src/engine/look/look.ts",
+  "to": "src/engine/look/look.ts",
+  "lines": 242,
+  "markers_replaced": 5
+ },
+ {
+  "id": "K29",
+  "from": "ricks-clips-studio/code/src/engine/look/premium.ts",
+  "to": "src/engine/look/premium.ts",
+  "lines": 296,
+  "markers_replaced": 3
+ },
+ {
+  "id": "K30",
+  "from": "ricks-clips-studio/code/src/engine/render/Video.tsx",
+  "to": "src/engine/render/Video.tsx",
+  "lines": 207,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K31",
+  "from": "ricks-clips-studio/code/src/engine/tools/align.py",
+  "to": "src/engine/tools/align.py",
+  "lines": 19,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K32",
+  "from": "ricks-clips-studio/code/src/engine/tools/camdbg.ts",
+  "to": "src/engine/tools/camdbg.ts",
+  "lines": 2,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K33",
+  "from": "ricks-clips-studio/code/src/engine/tools/estimate_timeline.py",
+  "to": "src/engine/tools/estimate_timeline.py",
+  "lines": 51,
+  "markers_replaced": 6
+ },
+ {
+  "id": "K34",
+  "from": "ricks-clips-studio/code/src/engine/tools/sbs.py",
+  "to": "src/engine/tools/sbs.py",
+  "lines": 9,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K35",
+  "from": "ricks-clips-studio/code/src/engine/tools/sheet.py",
+  "to": "src/engine/tools/sheet.py",
+  "lines": 38,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K36",
+  "from": "ricks-clips-studio/code/src/engine/tools/stills.mjs",
+  "to": "src/engine/tools/stills.mjs",
+  "lines": 15,
+  "markers_replaced": 1
+ },
+ {
+  "id": "K37",
+  "from": "ricks-clips-studio/code/src/engine/tools/stills.sh",
+  "to": "src/engine/tools/stills.sh",
+  "lines": 13,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K38",
+  "from": "ricks-clips-studio/code/src/engine/tools/timeline.py",
+  "to": "src/engine/tools/timeline.py",
+  "lines": 52,
+  "markers_replaced": 5
+ },
+ {
+  "id": "K39",
+  "from": "ricks-clips-studio/code/src/index.ts",
+  "to": "src/index.ts",
+  "lines": 3,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K40",
+  "from": "ricks-clips-studio/code/src/videos/01_example/ENGINE",
+  "to": "src/videos/01_example/ENGINE",
+  "lines": 1,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K41",
+  "from": "ricks-clips-studio/code/src/videos/01_example/VERSION",
+  "to": "src/videos/01_example/VERSION",
+  "lines": 1,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K42",
+  "from": "ricks-clips-studio/code/src/videos/01_example/look.ts",
+  "to": "src/videos/01_example/look.ts",
+  "lines": 7,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K43",
+  "from": "ricks-clips-studio/code/src/videos/01_example/set.tsx",
+  "to": "src/videos/01_example/set.tsx",
+  "lines": 16,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K44",
+  "from": "ricks-clips-studio/code/src/videos/01_example/solids.ts",
+  "to": "src/videos/01_example/solids.ts",
+  "lines": 6,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K45",
+  "from": "ricks-clips-studio/code/src/videos/01_example/stage.ts",
+  "to": "src/videos/01_example/stage.ts",
+  "lines": 18,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K46",
+  "from": "ricks-clips-studio/code/src/videos/01_example/takes.ts",
+  "to": "src/videos/01_example/takes.ts",
+  "lines": 14,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K47",
+  "from": "ricks-clips-studio/code/src/videos/01_example/timeline.ts",
+  "to": "src/videos/01_example/timeline.ts",
+  "lines": 13,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K48",
+  "from": "ricks-clips-studio/code/src/videos/01_example/tsconfig.json",
+  "to": "src/videos/01_example/tsconfig.json",
+  "lines": 1,
+  "markers_replaced": 3
+ },
+ {
+  "id": "K49",
+  "from": "ricks-clips-studio/code/src/videos/_template/ENGINE",
+  "to": "src/videos/_template/ENGINE",
+  "lines": 1,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K50",
+  "from": "ricks-clips-studio/code/src/videos/_template/VERSION",
+  "to": "src/videos/_template/VERSION",
+  "lines": 1,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K51",
+  "from": "ricks-clips-studio/code/src/videos/_template/look.ts",
+  "to": "src/videos/_template/look.ts",
+  "lines": 7,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K52",
+  "from": "ricks-clips-studio/code/src/videos/_template/set.tsx",
+  "to": "src/videos/_template/set.tsx",
+  "lines": 16,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K53",
+  "from": "ricks-clips-studio/code/src/videos/_template/solids.ts",
+  "to": "src/videos/_template/solids.ts",
+  "lines": 6,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K54",
+  "from": "ricks-clips-studio/code/src/videos/_template/stage.ts",
+  "to": "src/videos/_template/stage.ts",
+  "lines": 18,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K55",
+  "from": "ricks-clips-studio/code/src/videos/_template/takes.ts",
+  "to": "src/videos/_template/takes.ts",
+  "lines": 14,
+  "markers_replaced": 0
+ },
+ {
+  "id": "K56",
+  "from": "ricks-clips-studio/code/src/videos/_template/timeline.ts",
+  "to": "src/videos/_template/timeline.ts",
+  "lines": 13,
+  "markers_replaced": 2
+ },
+ {
+  "id": "K57",
+  "from": "ricks-clips-studio/code/src/videos/_template/tsconfig.json",
+  "to": "src/videos/_template/tsconfig.json",
+  "lines": 1,
+  "markers_replaced": 3
+ },
+ {
+  "id": "K58",
+  "from": "ricks-clips-studio/code/tsconfig.json",
+  "to": "tsconfig.json",
+  "lines": 1,
+  "markers_replaced": 0
+ }
+]
